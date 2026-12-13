@@ -6,7 +6,7 @@ Prosta lista zadan w Django: dodawanie, odhaczanie i usuwanie zadan, plus panel 
 
 ```
 uv sync
-cp .env.example .env        # i wpisz w DJANGO_SECRET_KEY losowy ciag
+cp .env.example .env
 uv run python manage.py migrate
 uv run python manage.py runserver
 ```
@@ -14,7 +14,7 @@ uv run python manage.py runserver
 Strona: http://127.0.0.1:8000/  
 Admin: http://127.0.0.1:8000/admin/ (najpierw `uv run python manage.py createsuperuser`)
 
-Losowy klucz: `uv run python -c "import secrets; print(secrets.token_urlsafe(50))"`
+Wpisz w `.env` losowy `DJANGO_SECRET_KEY`, np.: `uv run python -c "import secrets; print(secrets.token_urlsafe(50))"`
 
 ## Testy
 
